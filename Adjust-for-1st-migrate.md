@@ -1,5 +1,7 @@
 .env を手直しすれば migrate できる
 
+`❯ docker exec -it php bash`
+
 ```
 root@e327183db108:/var/www# cat .env | grep DB_
 DB_CONNECTION=mysql
